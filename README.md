@@ -61,19 +61,11 @@ A responsive website clone developed using HTML, CSS, and Bootstrap.
 
 ---
 
-📊 GitHub Stats
-
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=PREMANSHU05&show_icons=true&theme=tokyonight)
-
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=PREMANSHU05&layout=compact&theme=tokyonight)
-
----
-
 🌐 Connect With Me
 
 - 📧 premanshupadwal@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com
-- 💻 LeetCode: https://leetcode.com
+- 💼 LinkedIn: www.linkedin.com/in/premanshu-padwal-8551a4317
+- 💻 LeetCode: https://leetcode.com/u/premanshu05/
 
 ---
 
