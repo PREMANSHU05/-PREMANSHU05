@@ -1,7 +1,7 @@
 Hi 👋, I'm Premanshu Padwal
 
 🎓 B.Tech CSE Student at YCCE, Nagpur
-💻 Passionate about Java, Data Structures & Algorithms, Web Development, and Cybersecurity
+💻 Passionate about Java, Data Structures & Algorithms, Web Development.
 🌱 Currently learning Full Stack Development and Problem Solving
 
 ---
@@ -11,7 +11,6 @@ Hi 👋, I'm Premanshu Padwal
 - 🎓 3rd Year Computer Science Engineering Student
 - 💡 Strong interest in Coding, DSA, and Web Technologies
 - 🧠 Solving problems on LeetCode
-- 🔐 Exploring the field of Cybersecurity
 - 🌱 Improving my skills in Java, JavaScript, and Backend Development
 
 ---
@@ -31,6 +30,8 @@ Web Development
 - Bootstrap
 - Node.js
 - Express.js
+- React.js
+- Tailwind
 
 Database & Tools
 
