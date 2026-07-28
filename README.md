@@ -42,18 +42,6 @@ Database & Tools
 
 ---
 
-📌 Projects
-
-🌍 Wanderlust
-
-A travel and stay booking web application built using Node.js, Express.js, MongoDB, EJS, and Bootstrap.
-
-💻 Techno Web Clone
-
-A responsive website clone developed using HTML, CSS, and Bootstrap.
-
----
-
 📈 Currently Working On
 
 - 📚 Data Structures & Algorithms in Java
